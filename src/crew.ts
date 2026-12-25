@@ -37,7 +37,7 @@ export const PACKS: Record<Pack, { label: string; helmet: string; repo?: string 
   seo: { label: 'SEO', helmet: '#ff6a13', repo: 'AgriciDaniel/claude-seo' },
   marketing: { label: 'Marketing', helmet: '#2f7de1', repo: 'coreyhaines31/marketingskills' },
   blog: { label: 'Blog', helmet: '#f4f5f7', repo: 'AgriciDaniel/claude-blog' },
-  own: { label: 'Site crew', helmet: '#ffd21f' },
+  own: { label: 'Crew', helmet: '#ffd21f' },
 }
 
 export const LEADS: Lead[] = [

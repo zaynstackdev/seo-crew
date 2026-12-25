@@ -105,7 +105,7 @@ export function strapMap(colour: string, plain: boolean) {
   ctx.fillStyle = colour === '#f4f5f7' ? '#14181f' : '#ffffff'
   ctx.translate(98, 980); ctx.rotate(-Math.PI / 2)
   ctx.font = '700 98px "Barlow Condensed"'
-  if (!plain) ctx.fillText('Site crew', 0, 0)
+  if (!plain) ctx.fillText('SEO crew', 0, 0)
   map.wrapT = RepeatWrapping
   return map
 }

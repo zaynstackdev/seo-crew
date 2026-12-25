@@ -1,11 +1,11 @@
 <div align="center">
 
-# Site Crew
+# SEO Crew
 
 **120 AI subagents check your website, one by one, and ask you before anything happens.**<br>
 Watch them work as swinging 3D badges, on your own computer.
 
-[![Tests](https://github.com/zaynstackdev/site-crew/actions/workflows/ci.yml/badge.svg)](https://github.com/zaynstackdev/site-crew/actions/workflows/ci.yml)
+[![Tests](https://github.com/zaynstackdev/seo-crew/actions/workflows/ci.yml/badge.svg)](https://github.com/zaynstackdev/seo-crew/actions/workflows/ci.yml)
 [![MIT licence](https://img.shields.io/badge/licence-MIT-ffd21f)](LICENSE)
 [![Runs on your computer](https://img.shields.io/badge/runs-on%20your%20computer-1b3f91)](#what-leaves-your-computer)
 
@@ -22,8 +22,8 @@ really happened.
 You need [Node.js 24](https://nodejs.org) or newer and git.
 
 ```bash
-git clone https://github.com/zaynstackdev/site-crew.git
-cd site-crew
+git clone https://github.com/zaynstackdev/seo-crew.git
+cd seo-crew
 npm install
 npm start
 ```
@@ -83,7 +83,7 @@ Google, Bing or Firecrawl. Keys stay in `.env.local`, readable only by you, and 
 - One Claude job takes about a minute and reads roughly 40,000 to 60,000 tokens from your plan or key.
 - It finds and plans. It doesn't change your site yet.
 - This is a first version. All free checks are tested, but only a few of the 95 thinking agents have been tried on real sites. If
-  one gives you nonsense, [tell us](https://github.com/zaynstackdev/site-crew/issues): that is the most useful thing you can do.
+  one gives you nonsense, [tell us](https://github.com/zaynstackdev/seo-crew/issues): that is the most useful thing you can do.
 - Tried on macOS. Linux should work. Windows is untested.
 
 ## Make it yours

@@ -57,7 +57,7 @@ export function App() {
   return (
     <div className="app">
       <aside className="panel">
-        <h1>Site crew</h1>
+        <h1>SEO crew</h1>
         <p className="intro">{LEADS.length} leaders with {visible.length} subagents work on your site, one at a time. They stop and ask you when something is missing.</p>
         <form onSubmit={go}>
           <label htmlFor="url">Website</label>

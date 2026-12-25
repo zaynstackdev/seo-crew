@@ -71,7 +71,7 @@ export function resultOf(line: Record<string, any>, model: string): { value: unk
 
 export const opus: Opus = async (job) => {
   // An empty folder, so no project notes are read along.
-  const folder = await mkdtemp(join(tmpdir(), 'site-crew-'))
+  const folder = await mkdtemp(join(tmpdir(), 'seo-crew-'))
   try {
     const signal = AbortSignal.any([job.signal, AbortSignal.timeout(MAX_MINUTES * 60_000)])
     const child = spawn('claude', args(job), { cwd: folder, env: cleanEnv(process.env, keyFrom()('claude')), signal, stdio: ['pipe', 'pipe', 'ignore'] })

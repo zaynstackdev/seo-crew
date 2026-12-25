@@ -1,11 +1,11 @@
 {
-  "name": "site-crew",
+  "name": "seo-crew",
   "private": true,
   "version": "0.1.0",
   "description": "120 AI subagents that check a website one by one, as 3D badges on your own computer.",
   "license": "MIT",
   "author": "ZaynStack (https://zaynstack.com)",
-  "repository": "github:zaynstackdev/site-crew",
+  "repository": "github:zaynstackdev/seo-crew",
   "engines": { "node": ">=24" },
   "type": "module",
   "scripts": {

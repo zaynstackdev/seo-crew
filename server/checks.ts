@@ -46,7 +46,7 @@ export class Site {
     this.requests++
     const res = await this.load(url, {
       signal: AbortSignal.any([this.signal, AbortSignal.timeout(15_000)]),
-      headers: { 'user-agent': 'SiteCrew/0.1' },
+      headers: { 'user-agent': 'SeoCrew/0.1' },
     })
     const html = (await res.text()).slice(0, 3_000_000)
     return { url: res.url || url, status: res.status, html, headers: res.headers, root: parse(html), ms: Date.now() - started }

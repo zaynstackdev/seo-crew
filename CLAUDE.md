@@ -1,4 +1,4 @@
-# Site Crew
+# SEO Crew
 
 Read [CONTRIBUTING.md](CONTRIBUTING.md) first: where things are, and the rules.
 
