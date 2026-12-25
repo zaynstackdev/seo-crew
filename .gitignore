@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.DS_Store
+._*
+plans/
+.env*
+!.env.example
+*service-account*.json
+packs/
+evals/
+MEMORY.md
+CLAUDE.local.md

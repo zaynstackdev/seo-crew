@@ -1,0 +1,39 @@
+{
+  "name": "site-crew",
+  "private": true,
+  "version": "0.1.0",
+  "description": "120 AI subagents that check a website one by one, as 3D badges on your own computer.",
+  "license": "MIT",
+  "author": "ZaynStack (https://zaynstack.com)",
+  "repository": "github:zaynstackdev/site-crew",
+  "engines": { "node": ">=24" },
+  "type": "module",
+  "scripts": {
+    "start": "node server/setup.ts --if-missing && vite --open",
+    "setup": "node server/setup.ts",
+    "dev": "vite",
+    "typecheck": "tsc --noEmit",
+    "test": "node --test --test-timeout=10000 server/*.test.ts",
+    "keys": "node server/add-keys.ts",
+    "eval": "node server/eval.ts",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@fontsource/barlow": "^5.3.1",
+    "@fontsource/barlow-condensed": "^5.3.1",
+    "@react-three/fiber": "^9.8.2",
+    "node-html-parser": "^9.0.23",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "^0.188.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.188.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.6"
+  }
+}
