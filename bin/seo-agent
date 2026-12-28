@@ -1,0 +1,46 @@
+#!/usr/bin/env bash
+set -euo pipefail
+
+usage() {
+  cat <<'HELP'
+Usage: seo-agent [open | ask QUESTION | audit TARGET | fix FINDING | implement CHANGE]
+
+Run from the website checkout when you want Claude to inspect or edit it.
+ask, audit and fix start in read-only plan mode.
+implement starts a local editing session with normal Claude Code permissions.
+HELP
+}
+
+command_name="${1:-open}"
+case "$command_name" in
+  -h|--help|help) usage; exit 0 ;;
+  open)
+    if (( $# > 1 )); then usage >&2; exit 2; fi
+    ;;
+  ask|audit|fix|implement)
+    shift
+    if [[ -z "$*" ]]; then usage >&2; exit 2; fi
+    ;;
+  *) usage >&2; exit 2 ;;
+esac
+
+if ! command -v claude >/dev/null 2>&1; then
+  echo 'Claude Code must be installed and available as claude on PATH.' >&2
+  exit 127
+fi
+
+source_file="${BASH_SOURCE[0]}"
+while [[ -L "$source_file" ]]; do
+  link_dir="$(cd -- "$(dirname -- "$source_file")" && pwd -P)"
+  source_file="$(readlink "$source_file")"
+  if [[ "$source_file" != /* ]]; then source_file="$link_dir/$source_file"; fi
+done
+plugin_root="$(cd -- "$(dirname -- "$source_file")/../claude-plugin" && pwd -P)"
+
+case "$command_name" in
+  open) exec claude --plugin-dir="$plugin_root" --agent=seo-crew:seo-agent ;;
+  implement) mode=default ;;
+  *) mode=plan ;;
+esac
+exec claude --plugin-dir="$plugin_root" --agent=seo-crew:seo-agent \
+  --permission-mode="$mode" -- "/seo-crew:$command_name $*"

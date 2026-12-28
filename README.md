@@ -39,6 +39,33 @@ That's it. The first start fetches the skills and opens the app. **Eight checks 
 For the thinking agents, install [Claude Code](https://claude.com/claude-code) and sign in. The crew starts your own copy of it
 in the background. No Claude plan? Run `npm run keys` and add an Anthropic API key instead of signing in.
 
+## Claude Code CLI and plugin
+
+The local plugin uses the same three packs as the dashboard: claude-seo, marketingskills for the
+website, and claude-blog. The site audit kit supplies focused audits and fix plans. If the packs are
+missing, follow [setup](#try-it) from this checkout first.
+
+Run from the website checkout you want Claude to work in. On this Mac, `seo-agent` is on the shell path.
+On another machine, use the absolute path to this checkout's `bin/seo-agent`.
+
+```shell
+seo-agent
+seo-agent ask "What is the right canonical for these paginated pages?"
+seo-agent audit "https://example.com"
+seo-agent fix "Plan fixes for duplicate titles on the product pages"
+seo-agent implement "Update the product title template to use the product name and brand"
+```
+
+The first three named commands start in Claude's read-only plan mode. `implement` applies an explicitly
+requested change locally with normal Claude Code permissions. The audit target can be a URL, a local
+site checkout, or a data export. Use the target project's checks to verify an implementation.
+
+To load the same plugin directly in Claude Code, run
+`claude --plugin-dir=/absolute/path/to/SeoAgent/claude-plugin` from the target checkout. Then use
+`/seo-crew:ask`, `/seo-crew:audit`, `/seo-crew:fix` or `/seo-crew:implement` in the session.
+Keep the local plugin directory alongside the checkout's `packs/`.
+[Claude Code plugins](https://code.claude.com/docs/en/plugins/overview)
+
 ## What does SEO Crew do?
 
 | | |

@@ -6,7 +6,10 @@ plans/
 .env*
 !.env.example
 *service-account*.json
-packs/
+/packs/*
+!/packs/seo-kit/
 evals/
 MEMORY.md
 CLAUDE.local.md
+.claude/
+__pycache__/
