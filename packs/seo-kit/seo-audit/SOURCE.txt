@@ -1,0 +1,2 @@
+SEO Audit Kit 0.1.30 by Sergey Skripko (MIT), https://github.com/grayskripko/marketing-skills
+Installed 2026-11-24 from SEO Audit-0.1.30-v31.zip: skills seo-audit, seo-page-audit, technical-seo-code-audit, search-console-data-review, seo-fix-plan (instructions only, no code).

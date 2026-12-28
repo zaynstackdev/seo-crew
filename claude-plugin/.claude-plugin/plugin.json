@@ -1,0 +1,10 @@
+{
+  "name": "seo-crew",
+  "description": "Ask website SEO questions, audit a site, plan fixes, and implement approved changes in Claude Code with the SEO Crew skill packs.",
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": {
+    "name": "ZaynStack",
+    "url": "https://zaynstack.com"
+  }
+}
