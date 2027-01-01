@@ -19,10 +19,10 @@
     "build": "vite build"
   },
   "dependencies": {
-    "@fontsource/barlow": "^5.3.1",
-    "@fontsource/barlow-condensed": "^5.3.1",
+    "@fontsource/barlow": "^6.0.1",
+    "@fontsource/barlow-condensed": "^6.0.1",
     "@react-three/fiber": "^9.8.2",
-    "node-html-parser": "^9.0.23",
+    "node-html-parser": "^9.0.24",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "three": "^0.188.0"
@@ -33,7 +33,7 @@
     "@types/react-dom": "^19.3.0",
     "@types/three": "^0.188.0",
     "@vitejs/plugin-react": "^6.4.0",
-    "typescript": "^6.0.3",
+    "typescript": "^7.1.2",
     "vite": "^8.4.6"
   }
 }
